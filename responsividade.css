@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: url("") center center no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    line-height: 1.6;
+    color: black;
+}
+
+header {
+    text-align: center;
+    background-color: rgba(150, 41, 8, 0.9);
+    padding: 20px;
+    color: white;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+nav button {
+    margin: 5px;
+    padding: 10px 15px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background-color: #2ecc71;
+}
+
+main {
+    padding: 20px;
+}
+
+.pagina {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgba(255, 176, 123, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.imagem-principal {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+#nes {
+    background-color: #d0f0c0;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="number"],
+input[type="button"] {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+input[type="button"] {
+    background-color: #27ae60;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="button"]:hover {
+    background-color: #2ecc71;
+}
+
+#resultado {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #ecf9ec;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+img{
+    width: 400px;
+}

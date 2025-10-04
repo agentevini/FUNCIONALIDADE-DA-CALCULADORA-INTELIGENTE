@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Inteligente de Carnes</title>
+    <link rel="stylesheet" href="responsividade.css">
+</head>
+
+<body>
+    <header class="form-center">
+        <h1>CALCULADORA INTELIGENTE DE CARNES</h1>
+        <nav>
+
+            <button onclick="mostrarSecao('pagina1')">Página 1</button>
+            <button onclick="mostrarSecao('pagina2')">Página 2</button>
+            <button onclick="mostrarSecao('pagina3')">Página 3</button>
+            <button onclick="mostrarSecao('pagina4')">Página 4</button>
+            <button onclick="mostrarSecao('pagina5')">Página 5</button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="pagina" id="pagina1">
+            <h2>Consumo Mundial de Carnes</h2>
+            <img src="imagem.jpeg" alt="Carnes" class="imagem-principal">
+
+            <div class="imagem-adicional"></div>
+            <p>
+                Você sabia que a média de consumo de carne no mundo está em torno de 365 milhões de toneladas de carnes, conforme dados da FAO (Organização das Nações Unidas para a Alimentação e a Agricultura)? Esse número representou um aumento de menos de 1% em relação
+                ao ano anterior. No Brasil, o consumo por habitante é em torno de 78 quilos por ano, colocando o país em 5° lugar no ranking mundial.
+            </p>
+        </section>
+
+
+        <section class="pagina" id="pagina2" style="display:none;">
+            <div id="nes">
+                <h2>Teste de consumo</h2>
+                <div class="form-inputs">
+                    <label for="HOMENS">Homens</label>
+                    <input type="number" id="HOMENS" placeholder="Qtd de homens">
+
+                    <label for="MULHERES">Mulheres</label>
+                    <input type="number" id="MULHERES" placeholder="Qtd de mulheres">
+
+                    <label for="CRIANÇAS">Crianças</label>
+                    <input type="number" id="CRIANÇAS" placeholder="Qtd de crianças">
+
+                    <input type="button" value="Calcular Consumo" onclick="calcularConsumo()">
+
+                    <div id="resultado"></div>
+
+                    <div class="imagem-adicional"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="pagina" id="pagina3" style="display:none;">
+            <h2>INTRODUÇÃO E DESENVOLVIMENTO</h2>
+            <p>
+                O sistema busca disponibilizar uma ferramenta prática que permita: Calcular o consumo diário, semanal e mensal de carnes para famílias ou grupos. Estimar o consumo específico de carnes em churrascos. Pesquisar informações sobre diferentes tipos de carnes.
+                Cadastrar e gerenciar dados de usuários. Simular um plano premium com período de teste e contador regressivo. Adaptar-se a diferentes dispositivos por meio de responsividade e menu tipo hamburger. 2. Estrutura do Projeto O projeto está
+                dividido em três arquivos principais: HTML (index.html): Estrutura semântica do site, contendo seções como Home, Entrar, Assinar e o Modal de Cadastro. Inclui inputs para cálculos, tabelas de carnes e exibição de resultados, além do menu
+                de navegação com suporte para mobile. CSS (projeto.css): Define o estilo visual do sistema, com cores, fontes, tabelas, inputs e botões. Traz também responsividade, estilização de cards, modal de cadastro com sobreposição, animações e
+                efeitos de hover. JavaScript (projeto.js): Responsável pelas funções lógicas e interativas: Navegação entre seções. Cálculos de consumo diário e de churrascos. Formatação de unidades de peso. Cadastro, edição e exclusão de usuários via
+                LocalStorage. Pesquisa e exibição de carnes em cards. Criação dinâmica da tabela de carnes. Contador regressivo do plano premium. Funcionalidade do menu hamburger para mobile. 3. Funcionalidades Implementadas Navegação entre seções: alternância
+                dinâmica entre Home, Entrar, Assinar e Cadastro. Calculadora de Consumo: entradas para homens, mulheres e crianças, com cálculo automático em gramas e quilos. Calculadora de Churrasco: estimativa específica para eventos, considerando perfis
+                diferentes de consumo. Cadastro de Usuário: modal para nome, e-mail e telefone, com armazenamento persistente em LocalStorage. Pesquisa de Carnes: busca dinâmica com exibição em cards interativos. Tabela de Carnes: preenchimento automático
+                para consulta rápida. Plano Premium: simulação de três dias de teste gratuito com contador regressivo em tempo real. Menu Responsivo: design adaptado a telas menores com hamburger animado. 4. Tecnologias Utilizadas HTML5 – Estrutura semântica
+                da aplicação. CSS3 – Estilização, responsividade e efeitos visuais. JavaScript (ES6) – Lógica de negócios, manipulação de DOM e armazenamento em LocalStorage.
+            </p>
+            <p>SARDINHA</p>
+            <img src="peixe.jpg" alt="Carnes" class="imagem-principal">
+            <p>FRANGO ASSADO</p>
+            <img src="frango.jpg" alt="Carnes" class="imagem-principal">
+
+
+
+            <div class="imagem-adicional"></div>
+        </section>
+
+
+        <section class="pagina" id="pagina4" style="display:none;">
+            <h2>O FUNCIONAMENTO DA CALCULADORA INTELIGENTE DE CARNES</h2>
+
+            <div class="imagem-adicional"></div>
+            <p>
+                O sistema busca disponibilizar uma ferramenta prática que permita: Calcular o consumo diário, semanal e mensal de carnes para famílias ou grupos. Estimar o consumo específico de carnes em churrascos. Pesquisar informações sobre diferentes tipos de carnes.
+                Cadastrar e gerenciar dados de usuários. Simular um plano premium com período de teste e contador regressivo. Adaptar-se a diferentes dispositivos por meio de responsividade e menu tipo hamburger. 2. Estrutura do Projeto O projeto está
+                dividido em três arquivos principais: HTML (index.html): Estrutura semântica do site, contendo seções como Home, Entrar, Assinar e o Modal de Cadastro. Inclui inputs para cálculos, tabelas de carnes e exibição de resultados, além do menu
+                de navegação com suporte para mobile. CSS (projeto.css): Define o estilo visual do sistema, com cores, fontes, tabelas, inputs e botões. Traz também responsividade, estilização de cards, modal de cadastro com sobreposição, animações e
+                efeitos de hover. JavaScript (projeto.js): Responsável pelas funções lógicas e interativas: Navegação entre seções. Cálculos de consumo diário e de churrascos. Formatação de unidades de peso. Cadastro, edição e exclusão de usuários via
+                LocalStorage. Pesquisa e exibição de carnes em cards. Criação dinâmica da tabela de carnes. Contador regressivo do plano premium. Funcionalidade do menu hamburger para mobile. 3. Funcionalidades Implementadas Navegação entre seções: alternância
+                dinâmica entre Home, Entrar, Assinar e Cadastro. Calculadora de Consumo: entradas para homens, mulheres e crianças, com cálculo automático em gramas e quilos. Calculadora de Churrasco: estimativa específica para eventos, considerando perfis
+                diferentes de consumo. Cadastro de Usuário: modal para nome, e-mail e telefone, com armazenamento persistente em LocalStorage. Pesquisa de Carnes: busca dinâmica com exibição em cards interativos. Tabela de Carnes: preenchimento automático
+                para consulta rápida. Plano Premium: simulação de três dias de teste gratuito com contador regressivo em tempo real. Menu Responsivo: design adaptado a telas menores com hamburger animado. 4. Tecnologias Utilizadas HTML5 – Estrutura semântica
+                da aplicação. CSS3 – Estilização, responsividade e efeitos visuais. JavaScript (ES6) – Lógica de negócios, manipulação de DOM e armazenamento em LocalStorage.s
+            </p>
+        </section>
+
+
+        <section class="pagina" id="pagina5" style="display:none;">
+            <h2>Conclusão</h2>
+            <p>
+                O projeto “Calculadora Inteligente de Carnes” apresenta-se como uma solução prática, moderna e educativa, totalmente funcional e responsiva. As funcionalidades implementadas tornam a aplicação uma ferramenta completa para cálculos de consumo de carnes,
+                gerenciamento de usuários e estudo de lógica aplicada em desenvolvimento web. Sua estrutura modular permite manutenção simples e futuras expansões, consolidando-se como um projeto ideal tanto para aprendizado quanto para uso prático.
+            </p>
+
+            <div class="imagem-adicional"></div>
+        </section>
+        <section class="pagina" id=" pagina6" style="display:none;">
+            <h3>funcionamento da calculadora</h3>
+            <p>A calculadora funciona da seguinte forma:</p>
+
+        </section>
+    </main>
+
+    <script>
+        function mostrarSecao(secaoId) {
+            const paginas = document.querySelectorAll(".pagina");
+            paginas.forEach(p => p.style.display = "none");
+            document.getElementById(secaoId).style.display = "block";
+        }
+
+        function calcularConsumo() {
+            const homens = parseInt(document.getElementById("HOMENS").value) || 0;
+            const mulheres = parseInt(document.getElementById("MULHERES").value) || 0;
+            const criancas = parseInt(document.getElementById("CRIANÇAS").value) || 0;
+
+            const consumoDia = homens * 100 + mulheres * 70 + criancas * 50;
+            const consumoSemanal = consumoDia * 7;
+            const consumoMensal = consumoDia * 30;
+
+            document.getElementById("resultado").innerHTML = `
+                <p><b>Consumo diário:</b> ${consumoDia} gramas</p>
+                <p><b>Consumo semanal:</b> ${consumoSemanal} gramas</p>
+                <p><b>Consumo mensal:</b> ${consumoMensal} gramas</p>
+            `;
+        }
+    </script>
+</body>
+
+</html>
